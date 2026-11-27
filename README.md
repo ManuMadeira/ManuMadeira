@@ -76,8 +76,8 @@ Sou a **Emmanuelly Madeira** (`ManuMadeira`), estudante de **Ciência da Computa
 ## Contribuições
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ManuMadeira/output/github-snake.svg">
-  <img alt="Cobrinha das contribuições do GitHub em vermelho e roxo" src="https://raw.githubusercontent.com/ManuMadeira/output/github-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/ManuMadeira/ManuMadeira/output/github-contribution-grid-snake.svg]">
+  <img alt="Cobrinha das contribuições do GitHub em vermelho e roxo" src="(https://raw.githubusercontent.com/ManuMadeira/ManuMadeira/output/github-contribution-grid-snake.svg">
 </picture>
 
 <div align="center">
