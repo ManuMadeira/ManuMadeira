@@ -1,4 +1,3 @@
-# Manu Madeira 🐈‍⬛
 
 <div align="center">
   <img src="./assets/banner-pixel.jpg" alt="Banner pixel art de Manu Madeira com gato preto, borboleta e floresta" width="100%">
@@ -7,6 +6,7 @@
 <div align="center">
 
 [![Universidade](https://img.shields.io/badge/Universidade-UTFPR-111111?style=for-the-badge&labelColor=111111&color=6D28D9)](#sobre-mim-🐾)
+
 [![Foco](https://img.shields.io/badge/Foco-IHC%20%E2%80%A2%20UX%2FUI%20%E2%80%A2%20Front--end-111111?style=for-the-badge&labelColor=111111&color=8B5CF6)](#sobre-mim-🐾)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-111111?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111111&color=6D28D9)](https://www.linkedin.com/in/emmanuelly-madeira/)
