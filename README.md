@@ -75,10 +75,13 @@ Sou a **Emmanuelly Madeira** (`ManuMadeira`), estudante de **Ciência da Computa
 
 ## Contribuições
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ManuMadeira/ManuMadeira/output/github-contribution-grid-snake.svg">
-  <img alt="Cobrinha das contribuições do GitHub em vermelho e roxo" src="https://raw.githubusercontent.com/ManuMadeira/ManuMadeira/output/github-contribution-grid-snake.svg">
-</picture>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ManuMadeira/ManuMadeira/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ManuMadeira/ManuMadeira/output/github-contribution-grid-snake.svg">
+    <img alt="Cobrinha das contribuições do GitHub" src="https://raw.githubusercontent.com/ManuMadeira/ManuMadeira/output/github-contribution-grid-snake.svg">
+  </picture>
+</div>
 
 <div align="center">
   <sub>Interfaces claras, código com propósito e aquela curiosidade de gato observando a tela.</sub>
